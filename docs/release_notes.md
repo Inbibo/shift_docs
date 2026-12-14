@@ -1,5 +1,21 @@
 # Release Notes
 
+## Version 1.3.0
+
+## Added
+
+### Core
+- Added support for parallel execution of workflow operators. *Shift-1351*
+- Added parallel isolation flag to control the execution isolation of workflow operators. *Shift-1355*
+- Added parallel priority parameter to control the parallel execution order of workflow operators. *Shift-1355*
+
+## Improvements
+
+### UI
+- Added support for 64-bit integer plug values to be correctly displayed in the Inspector widget. *Shift-1338*
+
+
+
 ## Version 1.2.1
 
 ## Improvements
