@@ -2,30 +2,30 @@
 
 ## Version 1.3.0
 
-## Added
+### Added
 
-### Core
+#### Core
 - Added support for parallel execution of workflow operators. *Shift-1351*
 - Added parallel isolation flag to control the execution isolation of workflow operators. *Shift-1355*
 - Added parallel priority parameter to control the parallel execution order of workflow operators. *Shift-1355*
 
-## Improvements
+### Improvements
 
-### UI
+#### UI
 - Added support for 64-bit integer plug values to be correctly displayed in the Inspector widget. *Shift-1338*
 
 
 
 ## Version 1.2.1
 
-## Improvements
-### Core
+### Improvements
+#### Core
 - Improved the casting to kList plugs so that huge memory peaks are decreased (avoiding potential crashes) *Shift-1289*
 - Added public method to create a connection using the Shift API. *Shift-1309*
 
 
-## BugFixes
-### Core
+### BugFixes
+#### Core
 - Fixed the truncation in the inspector plug widgets for lists, dictionaries, and iterable objects and instances. *Shift-1288*
 - Fixed the board items deletion logic so that all the selected connections are deleted. *Shift-1265*
 
