@@ -1,5 +1,5 @@
 # creativeSoftware
-A catalog to work with Digital Content Creation software. It includes operators for scene management, geometry handling, node graph manipulation and more, across popular DCC tools like Maya, Houdini, Blender, and Nuke.
+A catalog to work with Digital Content Creation software. It includes operators for scene management, geometry handling, node graph manipulation and more, across popular DCC tools like Maya, Houdini and Nuke.
 
 ---
 ## AlembicExport
@@ -606,7 +606,7 @@ Works for Maya, Houdini, and Nuke.
 
 Opens a scene from a filepath.
 
-Works for Maya, Houdini, Blender, and Nuke.
+Works for Maya, Houdini and Nuke.
 
 
 
@@ -625,7 +625,7 @@ Works for Maya, Houdini, Blender, and Nuke.
 
 Saves the scene to a file.
 
-Works for Maya, Houdini, Blender, and Nuke.
+Works for Maya, Houdini and Nuke.
 
 
 #### Inputs
